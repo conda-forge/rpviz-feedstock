@@ -1,6 +1,6 @@
 context:
   name: rpviz
-  version: 6.8.1
+  version: "6.8.2"
 
 package:
   name: ${{ name }}
@@ -8,7 +8,7 @@ package:
 
 source:
   url: https://github.com/brsynth/rpviz/archive/refs/tags/${{ version }}.tar.gz
-  sha256: f64861721392ca0fdecc016d9c9dd42f5ccdbc788819f79bf3ddd781174f49d9
+  sha256: 05598b6d05f2dc939a1dfe6a9347a42fe264aa7a83b052a2eea791d01ca926a7
 
 build:
   number: 0
